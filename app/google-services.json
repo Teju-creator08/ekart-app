@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644024515950",
+    "project_id": "eshopping-firebase-9cc6c",
+    "storage_bucket": "eshopping-firebase-9cc6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644024515950:android:2db39366366c53d5c2957f",
+        "android_client_info": {
+          "package_name": "com.dhruva.shopping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI6mM0g4CxMN_nbiht6JEHx-tzhyptoNo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
